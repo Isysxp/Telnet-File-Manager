@@ -88,6 +88,7 @@ namespace Telnet_File_Manager
                 MessageBox.Show("Config file write error....");
             }
             Frm1.Prompt = Prompt.Text;
+            Frm1.Hidden = hidden.Checked;
             Frm1.directoryToolStripMenuItem_Click(null, null);
             this.Close();
         }

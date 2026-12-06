@@ -73,6 +73,7 @@ namespace Telnet_File_Manager
         private const uint SC_CLOSE = 0xF060;
         private const uint MF_BYCOMMAND = 0x00000000;
         public bool Cncct = false;
+        public bool Hidden = false;
         public String Prompt;
         public Form CForm;
         public TelnetConnection Client;
@@ -253,7 +254,14 @@ namespace Telnet_File_Manager
             }
 
             listBox1.Items.Clear();
-            Client.WriteLine(" ls -la");
+            if (Hidden)
+            {
+                Client.WriteLine(" ls -la");
+            }
+            else
+            {
+                Client.WriteLine(" ls -l");
+            }
             line = " ";
             do
             {
