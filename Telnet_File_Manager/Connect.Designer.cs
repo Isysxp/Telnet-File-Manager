@@ -41,7 +41,6 @@
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.label5 = new System.Windows.Forms.Label();
             this.Prompt = new System.Windows.Forms.TextBox();
-            this.hidden = new System.Windows.Forms.CheckBox();
             this.SuspendLayout();
             // 
             // IPAddr
@@ -120,7 +119,7 @@
             // button1
             // 
             this.button1.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.Location = new System.Drawing.Point(132, 466);
+            this.button1.Location = new System.Drawing.Point(136, 410);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(231, 54);
             this.button1.TabIndex = 10;
@@ -151,23 +150,11 @@
             this.Prompt.Size = new System.Drawing.Size(102, 35);
             this.Prompt.TabIndex = 8;
             // 
-            // hidden
-            // 
-            this.hidden.AutoSize = true;
-            this.hidden.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.hidden.Location = new System.Drawing.Point(236, 388);
-            this.hidden.Name = "hidden";
-            this.hidden.Size = new System.Drawing.Size(180, 33);
-            this.hidden.TabIndex = 12;
-            this.hidden.Text = "Show hidden";
-            this.hidden.UseVisualStyleBackColor = true;
-            // 
             // Connect
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(508, 563);
-            this.Controls.Add(this.hidden);
+            this.ClientSize = new System.Drawing.Size(508, 505);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.Prompt);
             this.Controls.Add(this.button1);
@@ -201,6 +188,5 @@
         private System.Windows.Forms.Timer timer1;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.TextBox Prompt;
-        private System.Windows.Forms.CheckBox hidden;
     }
 }

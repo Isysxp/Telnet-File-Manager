@@ -276,6 +276,7 @@ namespace Telnet_File_Manager
             listBox1.Items.Add("..");
             listBox1.Items.AddRange(dtr);
             listBox1.Items.RemoveAt(listBox1.Items.Count - 1);
+            Hidden = false;
         }
 
         private void runToolStripMenuItem_Click(object sender, EventArgs e)
@@ -486,6 +487,12 @@ namespace Telnet_File_Manager
                 Client.Disconnect();
             }
             System.Windows.Forms.Application.Exit();
+        }
+
+        private void showHiddenToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Hidden = true;
+            directoryToolStripMenuItem_Click(null, null);
         }
     }
 }
