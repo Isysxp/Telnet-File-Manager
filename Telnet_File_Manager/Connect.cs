@@ -57,6 +57,7 @@ namespace Telnet_File_Manager
             }
             timer1.Enabled = true;
             mclient.Login(User.Text, Password.Text, Prompt.Text);
+            line = "";
             do
             {
                 line = line + mclient.Read();

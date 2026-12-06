@@ -93,7 +93,7 @@ namespace VT105.MinimalisticTelnet
 
         public void WriteLine(string cmd)
         {
-            Write(cmd + Constants.vbCr);
+            Write(cmd + Constants.vbCrLf);
         }
 
         public void Write(string cmd)
